@@ -1,0 +1,9 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Syntax highlighting for editor */
+.prism-editor-wrapper {
+  font-family: 'Fira Code', 'Fira Mono', monospace;
+  font-size: 14px;
+}
